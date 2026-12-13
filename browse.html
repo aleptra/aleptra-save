@@ -1,6 +1,8 @@
 <script src="https://cdn.front.nu/nightly/front.js"></script>
 <title>Files</title>
-<template srcdoc="../index" src="../_templates/default"></template>
+<template srcdoc="../index" src="../_templates/browse" runself=":*body">
+  <main inheritcontent="false" inheritattributes="bgcolor" padding="0"></main>
+</template>
 <div
   bindasset="endpoint:api.removefile.endpoint"
   bindvar="src:{endpoint}"

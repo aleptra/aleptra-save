@@ -1,32 +1,32 @@
-<div padding="2rem" gap="2rem" flex flexdirection="column">
+<div gap="2rem" flex flexdirection="column">
   <!-- Quick Actions -->
   <div flex gap="1rem" screen-xxs="flexdirection:[column]" screen-md="flexdirection:[row]">
-    <a href="browse.html" target="main" flex="1" padding="1.5rem" bgcolor="orange" color="white" border="none"
-      radius="0.5rem" cursor="pointer" hover="bgcolor:[darkorange]" textalign="center" globalize-get>▦
+    <a href="browse.html" target="main" flex="1" padding=".9rem 1.4rem" bgcolor="orange" color="white" border="none"
+      radius="1.5rem" cursor="pointer" hover="bgcolor:[#ff9500]" textalign="center" globalize-get template="true" style="box-shadow: 0 2px 6px rgba(255, 140, 0, 0.2);">▦
       Browse Files</a>
-    <a click="click:#upload" target="main" flex="1" padding="1.5rem" bgcolor="black" color="white" border="none"
-      radius="0.5rem" cursor="pointer" hover="bgcolor:[#333]" textalign="center" globalize-get>&#43;
+    <a click="click:#upload" target="main" flex="1" padding=".9rem 1.4rem" bgcolor="#2a2a2a" color="white" border="none"
+      radius="1.5rem" cursor="pointer" hover="bgcolor:[#1a1a1a]" textalign="center" globalize-get style="box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);">&#43;
       Upload Files</a>
   </div>
 
   <!-- Stats Grid -->
   <div flex gap="1rem" id="test" flexwrap="wrap">
-    <div flex="1" minwidth="150px" padding="1rem" bgcolor="whitesmoke" radius="0.5rem" border="1px solid #ddd">
+    <div flex="1" minwidth="150px" padding="1.5rem" bgcolor="white" radius="0.75rem" border="1px solid #e0e0e0" style="box-shadow: 0 2px 8px rgba(0,0,0,0.05);">
       <div flex flexdirection="column" gap="0.5rem">
         <small color="gray" globalize-get>Total Files</small>
-        <h2 id="fileCount">0</h2>
+        <h2 id="fileCount" color="black">0</h2>
       </div>
     </div>
-    <div flex="1" minwidth="150px" padding="1rem" bgcolor="whitesmoke" radius="0.5rem" border="1px solid #ddd">
+    <div flex="1" minwidth="150px" padding="1.5rem" bgcolor="white" radius="0.75rem" border="1px solid #e0e0e0" style="box-shadow: 0 2px 8px rgba(0,0,0,0.05);">
       <div flex flexdirection="column" gap="0.5rem">
         <small color="gray" globalize-get>Storage Used</small>
-        <h2 id="size">0</h2>
+        <h2 id="size" color="black">0</h2>
       </div>
     </div>
   </div>
 
   <!-- Recent Files Section -->
-  <h2 margintop="2rem" globalize-get>Recent Files</h2>
+  <h2 margintop="2rem" globalize-get>Recents</h2>
   <table minwidth="100%">
     <thead>
       <th>Name</th>
