@@ -1,17 +1,17 @@
 <div id="loader" class="loader"></div>
 <div overflow="auto" width="100%" padding="1rem" maxheight="90vh" scrollbar--set="width:thin;thumb:black;track:#eeeeee">
-  <table minwidth="100%">
+  <table minwidth="100%" id="files">
     <thead borderbottom="1px solid black" bgcolor="white" zindex="2" top="-1rem" sticky>
       <th scope="col" whitespace="nowrap">Name</th>
       <th scope="col" whitespace="nowrap">Size</th>
       <th scope="col">Modified</th>
       <th scope="col" whitespace="nowrap" width="1rem"></th>
     </thead>
-    <tbody bindvar="src2;search:search-query" storage-bindcookie="auth" bindasset="endpoint:api.file.endpoint" data-src="{endpoint}"
+    <tbody bindvar="src2" storage-bindcookie="auth" bindasset="endpoint:api.file.endpoint" data-src="{endpoint}"
       data-header="Authorization:Bearer {auth}" data-loader="#loader" data-iterate="files"
-      data-sort="files.type" data-filter="(name~[{search}])">
-      <tr mouseover="bgcolor:[whitesmoke]" mouseout="bgcolor:[inherit]">
-        <td data-get="name" data-set="type:type" whitespace="nowrap"
+      data-sort="files.type">
+      <tr mouseover="bgcolor:[whitesmoke]" mouseout="bgcolor:[inherit]" filtersearch--select>
+        <td data-get="name" data-set="type:type" whitespace="nowrap" filtersearch--match
           ondata-get="if:([{type}]:[file])/insertafterbegin:[📄 ]?insertafterbegin:[📁 ]"></td>
         <td data-get="size" whitespace="nowrap"></td>
         <td data-get="modified" whitespace="nowrap"></td>
