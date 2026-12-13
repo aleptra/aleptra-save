@@ -7,9 +7,9 @@
       <th scope="col">Modified</th>
       <th scope="col" whitespace="nowrap" width="1rem"></th>
     </thead>
-    <tbody bindvar="src2" storage-bindcookie="auth" bindasset="endpoint:api.file.endpoint" data-src="{endpoint}"
+    <tbody bindvar="src2;search:search-query" storage-bindcookie="auth" bindasset="endpoint:api.file.endpoint" data-src="{endpoint}"
       data-header="Authorization:Bearer {auth}" data-loader="#loader" data-iterate="files"
-      data-sort="files.type">
+      data-sort="files.type" data-filter="(name~[{search}])">
       <tr mouseover="bgcolor:[whitesmoke]" mouseout="bgcolor:[inherit]">
         <td data-get="name" data-set="type:type" whitespace="nowrap"
           ondata-get="if:([{type}]:[file])/insertafterbegin:[📄 ]?insertafterbegin:[📁 ]"></td>

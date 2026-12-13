@@ -30,9 +30,9 @@
         screen-xl="hide" margin="1rem 0.35rem">
       <a target="_top" href="./" screen-xxs="show" screen-xl="hide" color="black"
         fontsize="1em" letterspacing="0" bold>Save</a>
-      <input type="text" width="200px" placeholder="Search files..." placeholdercolor="silver" padding="0.4rem 1rem" radius="0.1rem"
+      <input type="text" id="search-input" width="200px" placeholder="Search files..." placeholdercolor="silver" padding="0.4rem 1rem" radius="0.1rem"
         border="1px solid #e8e8e8" mouseover="bordercolor:[#ddd]" mouseout="bordercolor:[#e8e8e8]" bgcolor="#f9f9f9"
-        color="black" fontsize="15px" screen-xxs="hide" screen-xl="show">
+        color="black" fontsize="15px" screen-xxs="hide" screen-xl="show" keyup="bindvar:search-query:[value]">
     </div>
     <div flex gap="1rem" alignitems="center">
       <details class="pr" flex="none" clickoutside="close">
